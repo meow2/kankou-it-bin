@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://meow2.github.io/kankou-it-bin/sitemap.xml
